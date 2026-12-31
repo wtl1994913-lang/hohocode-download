@@ -3,7 +3,7 @@
 用手机操控电脑上的 AI 工具（Claude Code、OpenCode、Codex、Antigravity、Qwen Code、Kimi 等）。这里存放电脑端的安装包；iPhone App 正在内部试用，尚未上架。
 
 ## 安装
-安装完成后，窗口会自动显示二维码。打开手机上的 HohoCode 扫码，确认两边数字一致，在电脑上输入 `y` 并按回车键，即可使用。
+安装完成后，窗口会自动显示二维码。打开手机上的 HohoCode 扫码，确认两边数字一致，然后在电脑上同意（Mac 点击“同意”，Windows 和 Linux 输入 `y` 并按回车键），即可使用。
 
 ### Windows
 1. 下载 **[HohoCode-Windows.cmd](https://github.com/wtl1994913-lang/hohocode-download/releases/latest/download/HohoCode-Windows.cmd)**。如果浏览器提示文件不常见，请选择“保留”。
@@ -16,16 +16,23 @@ irm https://github.com/wtl1994913-lang/hohocode-download/releases/latest/downloa
 ```
 
 ### Mac
-按 Command + 空格键，输入“终端”并按回车键，然后粘贴下面这行，再按回车键：
+1. 下载 **[HohoCode-Mac.zip](https://github.com/wtl1994913-lang/hohocode-download/releases/latest/download/HohoCode-Mac.zip)**。
+2. 在“下载”文件夹中双击 HohoCode（如果只看到 zip 文件，请先双击它）。系统询问是否打开时，点击“打开”。
+
+需要 macOS 13 或更高版本，不需要密码，也不需要另外安装软件。习惯用终端的，也可以运行：
 
 ```sh
 curl -fsSL https://github.com/wtl1994913-lang/hohocode-download/releases/latest/download/install.sh | sh
 ```
 
-需要 Python 3.9 以上和 tmux。缺少时会先询问，再通过 [Homebrew](https://brew.sh) 安装；没有 Homebrew 时，请先安装它。
-
 ### Linux
-打开终端（多数系统可以按 Ctrl + Alt + T），运行与 Mac 相同的命令。缺少 tmux 或 Python 时会先询问，再用系统的包管理器安装。请不要在命令前加 `sudo`。
+打开终端（多数系统可以按 Ctrl + Alt + T），运行：
+
+```sh
+curl -fsSL https://github.com/wtl1994913-lang/hohocode-download/releases/latest/download/install.sh | sh
+```
+
+多数系统不需要另外安装软件；缺少 Python 3.9 以上版本时会先询问，再用系统的包管理器安装。请不要在命令前加 `sudo`。
 
 安装后在后台运行，开机或登录后自动启动。
 
@@ -51,4 +58,4 @@ HohoCode 是独立产品，与上述 AI 工具的提供方没有关联。
 
 ---
 
-**English**: HohoCode lets you run the AI tools on your computer from your phone. This page hosts the computer app for Mac, Linux and Windows. The iPhone app is in private testing. On Windows, download and double-click HohoCode-Windows.cmd. On Mac and Linux, paste the command above into a terminal. A pairing code appears when setup is done. Free to use; all rights reserved. Third-party licenses are in [NOTICES](NOTICES).
+**English**: HohoCode lets you run the AI tools on your computer from your phone. This page hosts the computer app for Mac, Linux and Windows. The iPhone app is in private testing. On Mac, download HohoCode-Mac.zip and open HohoCode. On Windows, download and double-click HohoCode-Windows.cmd. On Linux, paste the command above into a terminal. A pairing code appears when setup is done. Free to use; all rights reserved. Third-party licenses are in [NOTICES](NOTICES).
