@@ -3,32 +3,36 @@
 用手机操控电脑上的 AI 工具（Claude Code、OpenCode、Codex、Antigravity、Qwen Code、Kimi 等）。这里存放电脑端的安装包；iPhone App 正在内部试用，尚未上架。
 
 ## 安装
-### Mac 和 Linux
-在电脑的终端中运行：
-
-```sh
-curl -fsSL https://github.com/wtl1994913-lang/hohocode-download/releases/latest/download/install.sh | sh
-```
-
-- 不需要管理员权限，请不要加 `sudo`。
-- 需要 Python 3.9 以上和 tmux。缺少时会先询问，再用系统的包管理器安装；Mac 需要先装好 [Homebrew](https://brew.sh)。
-- 安装后在后台运行，开机自动启动。
+安装完成后，窗口会自动显示二维码。打开手机上的 HohoCode 扫码，确认两边数字一致，在电脑上输入 `y` 并按回车键，即可使用。
 
 ### Windows
-需要 Windows 10 或 11（64 位）。打开“开始”菜单，搜索并打开 PowerShell，运行：
+1. 下载 **[HohoCode-Windows.cmd](https://github.com/wtl1994913-lang/hohocode-download/releases/latest/download/HohoCode-Windows.cmd)**。如果浏览器提示文件不常见，请选择“保留”。
+2. 双击打开。如果出现“Windows 已保护你的电脑”，请点击“更多信息”，再点击“仍要运行”。
+
+需要 Windows 10 或 11（64 位），不需要管理员权限，也不需要另外安装 Python 等组件。程序目前没有购买微软的代码签名，所以会出现上面的提示。也可以打开 PowerShell 运行：
 
 ```powershell
 irm https://github.com/wtl1994913-lang/hohocode-download/releases/latest/download/install.ps1 | iex
 ```
 
-- 不需要管理员权限，也不需要另外安装 Python 等组件。
-- 安装后在后台运行，登录 Windows 后自动启动。
-- 程序目前没有购买微软的代码签名，系统或杀毒软件可能提示来源未知。
+### Mac
+按 Command + 空格键，输入“终端”并按回车键，然后粘贴下面这行，再按回车键：
+
+```sh
+curl -fsSL https://github.com/wtl1994913-lang/hohocode-download/releases/latest/download/install.sh | sh
+```
+
+需要 Python 3.9 以上和 tmux。缺少时会先询问，再通过 [Homebrew](https://brew.sh) 安装；没有 Homebrew 时，请先安装它。
+
+### Linux
+打开终端（多数系统可以按 Ctrl + Alt + T），运行与 Mac 相同的命令。缺少 tmux 或 Python 时会先询问，再用系统的包管理器安装。请不要在命令前加 `sudo`。
+
+安装后在后台运行，开机或登录后自动启动。
 
 ## 使用
 | 命令 | 作用 |
 |---|---|
-| `hoho pair` | 配对手机 |
+| `hoho pair` | 配对其他手机 |
 | `hoho open` | 在电脑上打开正在进行的对话 |
 | `hoho phones` | 查看已配对的手机 |
 | `hoho remove 编号` | 移除手机 |
@@ -47,4 +51,4 @@ HohoCode 是独立产品，与上述 AI 工具的提供方没有关联。
 
 ---
 
-**English**: HohoCode lets you run the AI tools on your computer from your phone. This page hosts the computer app for Mac, Linux and Windows. The iPhone app is in private testing. Install with the command above, then run `hoho pair`. Free to use; all rights reserved. Third-party licenses are in [NOTICES](NOTICES).
+**English**: HohoCode lets you run the AI tools on your computer from your phone. This page hosts the computer app for Mac, Linux and Windows. The iPhone app is in private testing. On Windows, download and double-click HohoCode-Windows.cmd. On Mac and Linux, paste the command above into a terminal. A pairing code appears when setup is done. Free to use; all rights reserved. Third-party licenses are in [NOTICES](NOTICES).
